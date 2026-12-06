@@ -12,8 +12,6 @@ int main(int argc, char** argv) {
 		add += 1;
 	if (argc > 1 && strcmp(argv[1], "--rm") == 0)
 		rm += 1;
-	if (argc > 2) 
-		broken = 0;
 	else {
 		broken = 0; 
 		printf("Use arguments 'show', 'add' or 'rm'\n");
