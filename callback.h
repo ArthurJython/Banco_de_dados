@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include "sqlite3.h"
 #include <string.h>
+#include <stdlib.h>
 
 static int callback(void* data, int argc, char** argv, char** azColName) {
 	fprintf(stderr, "%s: ", (const char*)data);
